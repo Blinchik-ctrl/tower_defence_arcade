@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="128" tileheight="128" infinite="0" nextlayerid="8" nextobjectid="14">
+ <tileset firstgid="1" name="tileset_towet_defense" tilewidth="128" tileheight="128" tilecount="299" columns="23">
+  <image source="towerDefense_tilesheet@2.png" width="2944" height="1664"/>
+ </tileset>
+ <tileset firstgid="300" source="../../tower_defense.tsx"/>
+ <layer id="1" name="ground" width="20" height="12">
+  <data encoding="base64" compression="zlib">
+   eJxzYWRgcEHDFQwQDGOjy5OCqWkWtcygp7nDAY+GzeANKwCUs0Kv
+  </data>
+ </layer>
+ <layer id="6" name="path" width="20" height="12">
+  <data encoding="base64" compression="zlib">
+   eJxjYEAFnYzYMbHy6IBW5pHLHynm4TJ3oM2jlnvobd5gzQ8Ad/I9dQ==
+  </data>
+ </layer>
+ <layer id="7" name="buildable" width="20" height="12" visible="0">
+  <data encoding="base64" compression="zlib">
+   eJwLYWJgCEHCuACx8uiYVuaRyx8p5uEyd6DNG6zhRe/0Sy3zAEX9KlU=
+  </data>
+ </layer>
+ <objectgroup id="5" name="waypoints">
+  <object id="1" name="1" x="128" y="1152">
+   <point/>
+  </object>
+  <object id="3" name="2" x="128" y="1408">
+   <point/>
+  </object>
+  <object id="4" name="3" x="640" y="1408">
+   <point/>
+  </object>
+  <object id="5" name="4" x="640" y="128">
+   <point/>
+  </object>
+  <object id="6" name="5" x="1152" y="128">
+   <point/>
+  </object>
+  <object id="7" name="6" x="1152" y="1408">
+   <point/>
+  </object>
+  <object id="8" name="7" x="1664" y="1408">
+   <point/>
+  </object>
+  <object id="9" name="8" x="1664" y="128">
+   <point/>
+  </object>
+  <object id="10" name="9" x="2176" y="128">
+   <point/>
+  </object>
+  <object id="11" name="10" x="2176" y="768">
+   <point/>
+  </object>
+  <object id="13" name="11" x="2432" y="768">
+   <point/>
+  </object>
+ </objectgroup>
+</map>
